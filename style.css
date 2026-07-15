@@ -1,0 +1,16 @@
+html,body{
+    font-family: var(--font-first);
+}
+
+
+
+@font-face {
+    font-family: 'first';
+    src:url('weThinkElastic-Svg/res/aa.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+:root{
+    --font-first:'first',sans-serif;
+}
